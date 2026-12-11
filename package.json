@@ -18,12 +18,12 @@
   "devDependencies": {
     "@types/node": "^24.0.0",
     "esbuild": "^0.28.2",
-    "eslint": "^10.8.1",
+    "eslint": "^10.16.0",
     "preact": "^10.29.8",
     "preact-render-to-string": "^6.7.0",
     "prettier": "^3.9.6",
     "typescript": "^5.6.0",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.75.0",
     "@number0/iroh": "1.1.0"
   },
   "dependencies": {}
